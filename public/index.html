@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OSAJA Memory</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1b1145">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="home">
+      <div class="fan"><span>🦊</span><span>🚀</span><span>🍩</span></div>
+      <h1>OSAJA<span>Memory</span></h1>
+      <p>Match the pairs. Beat the record.</p>
+
+      <input id="player" maxlength="16" placeholder="Your name" aria-label="Your name">
+
+      <h2>Theme</h2>
+      <div class="choices" id="themes">
+        <button data-v="animals" class="on">🦊 Animals</button>
+        <button data-v="food">🍩 Food</button>
+        <button data-v="space">🚀 Space</button>
+      </div>
+
+      <h2>Level</h2>
+      <div class="choices" id="levels">
+        <button data-v="easy" class="on">Easy</button>
+        <button data-v="medium">Medium</button>
+        <button data-v="hard">Hard</button>
+      </div>
+
+      <button class="big" id="play">Play</button>
+      <p id="bestText"></p>
+
+      <div class="board-box">
+        <h2>🏆 Leaderboard</h2>
+        <ol id="leaders"></ol>
+      </div>
+    </section>
+
+    <section id="game" hidden>
+      <header>
+        <button id="back" aria-label="Home">🏠</button>
+        <div class="stat"><small>Time</small><b id="time">0</b></div>
+        <div class="stat"><small>Moves</small><b id="moves">0</b></div>
+        <div class="stat"><small>Score</small><b id="score">0</b></div>
+        <button id="sound" aria-label="Sound">🔊</button>
+      </header>
+      <div id="combo"></div>
+      <div id="board"></div>
+    </section>
+  </main>
+
+  <div id="win" hidden>
+    <div class="panel">
+      <h2>Well done!</h2>
+      <div id="stars"></div>
+      <p id="result"></p>
+      <button class="big" id="again">Play again</button>
+      <button id="menu">Home</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
